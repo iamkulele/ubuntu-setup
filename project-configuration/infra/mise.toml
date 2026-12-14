@@ -1,0 +1,7 @@
+[tools]
+terraform = "1.11"
+opentofu = "1.9"
+kubectl = "1.32"
+helm = "3.17"
+python = "3.12"
+go = "1.24"
